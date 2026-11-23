@@ -151,7 +151,7 @@ FOOT = '''<footer class="foot">
         MB „TSP Statyba“ · Įm. k. 306822009 · PVM kodas LT100017734711<br>
         Šatrijos g. 20-1, LT-76230 Šiauliai ·
         <a class="tnum" href="tel:{telr}">{tel}</a> ·
-        <a href="mailto:tavostatybupartneris@gmail.com">tavostatybupartneris@gmail.com</a>
+        <a href="mailto:info@tspstatyba.lt">info@tspstatyba.lt</a>
       </p>
       <p class="foot__b">
         <a href="https://www.facebook.com/TSPstatyba" target="_blank" rel="noopener">Facebook</a>
