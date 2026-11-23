@@ -113,22 +113,66 @@
   vids.forEach(function (box) {
     var v = box.querySelector('video');
     if (!v) return;
-    if (reduce) { box.classList.add('is-paused'); return; }
     var play = function () {
       var pr = v.play();
       if (pr && pr.catch) pr.catch(function () { box.classList.add('is-paused'); });
     };
+    v.addEventListener('playing', function () { box.classList.remove('is-paused'); box.classList.add('is-on'); });
+    v.addEventListener('pause', function () {
+      if (!document.hidden) box.classList.add('is-paused');
+    });
+    /* NT bloko video: mygtukas leidžia paleisti ranka (ir su reduced-motion) */
+    var btn = box.querySelector('.case__play');
+    if (btn) btn.addEventListener('click', function () { v.preload = 'auto'; play(); });
+    /* paspaudus ant besisukančio video: pauzė (grįžta paleidimo mygtukas) */
+    v.addEventListener('click', function () { if (v.paused) play(); else v.pause(); });
+    var poster = v.getAttribute('data-poster');
+    if (reduce) { box.classList.add('is-paused'); return; }
     if (canObserve) {
       new IntersectionObserver(function (es) {
-        if (es[0].isIntersecting) { v.preload = 'auto'; play(); }
+        if (es[0].isIntersecting) { if (poster && !v.poster) v.poster = poster; v.preload = 'auto'; play(); }
         else { v.pause(); }
       }, { threshold: 0.25 }).observe(box);
     } else {
       v.preload = 'auto'; play();
     }
-    v.addEventListener('playing', function () { box.classList.remove('is-paused'); });
-    v.addEventListener('pause', function () {
-      if (!document.hidden) box.classList.add('is-paused');
+  });
+
+  /* ---------- darbų nuotraukų juostos kraunamos tik priartėjus (antraeilės nuotraukos) ---------- */
+  var hydrate = function (s) {
+    [].slice.call(s.querySelectorAll('[data-srcset]')).forEach(function (e) {
+      e.setAttribute('srcset', e.getAttribute('data-srcset')); e.removeAttribute('data-srcset');
+    });
+    [].slice.call(s.querySelectorAll('img[data-src]')).forEach(function (i) {
+      i.setAttribute('src', i.getAttribute('data-src')); i.removeAttribute('data-src');
+    });
+  };
+  var lazyStrips = [].slice.call(document.querySelectorAll('.case__strip'));
+  if (canObserve) {
+    var sio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { hydrate(e.target); sio.unobserve(e.target); } });
+    }, { rootMargin: '300px 0px' });
+    lazyStrips.forEach(function (s) { sio.observe(s); });
+  } else {
+    lazyStrips.forEach(hydrate);
+  }
+
+  /* ---------- darbų nuotraukų juosta: rodyklės desktop'e, kai netelpa ---------- */
+  [].slice.call(document.querySelectorAll('[data-strip]')).forEach(function (wrap) {
+    var s = wrap.querySelector('.case__strip');
+    if (!s) return;
+    var upd = function () {
+      wrap.classList.toggle('can-l', s.scrollLeft > 4);
+      wrap.classList.toggle('can-r', s.scrollLeft + s.clientWidth < s.scrollWidth - 4);
+    };
+    s.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+    [].slice.call(wrap.querySelectorAll('.strip__btn')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var dir = b.classList.contains('strip__btn--l') ? -1 : 1;
+        s.scrollBy({ left: dir * s.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
+      });
     });
   });
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TSP Statyba · statybos, apdailos ir renovacijos darbai Šiauliuose</title>
-<meta name="description" content="MB „TSP Statyba“: vidaus ir lauko apdaila, klinkerio klijavimas, šiltinimas ir renovacija Šiauliuose. Tavo statybų partneris. +370 639 94290.">
+<title>TSP Statyba · vidaus apdaila, šiltinimas, klinkerio klijavimas, NT Šiauliuose</title>
+<meta name="description" content="MB „TSP Statyba“, Šiauliai: vidaus apdaila, šiltinimas, klinkerio klijavimas, NT pardavimas ir vystymas. Tavo statybų partneris. +370 639 94290.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://tspstatyba.lt/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -16,8 +16,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="lt_LT">
 <meta property="og:site_name" content="TSP Statyba">
-<meta property="og:title" content="TSP Statyba · statybos, apdailos ir renovacijos darbai Šiauliuose">
-<meta property="og:description" content="Vidaus ir lauko apdaila, klinkeris, šiltinimas ir renovacija Šiauliuose ir regione.">
+<meta property="og:title" content="TSP Statyba · vidaus apdaila, šiltinimas, klinkerio klijavimas, NT Šiauliuose">
+<meta property="og:description" content="Vidaus apdaila, šiltinimas, klinkerio klijavimas. NT pardavimas ir vystymas Šiauliuose.">
 <meta property="og:url" content="https://tspstatyba.lt/">
 <meta property="og:image" content="https://tspstatyba.lt/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,18 +25,20 @@
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preload" href="/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-2048.webp"
-      imagesrcset="img/hero-1600.webp 1600w, img/hero-2048.webp 2048w"
+<link rel="preload" as="image" type="image/avif" href="img/hero-tsp-2000.avif"
+      imagesrcset="img/hero-tsp-1600.avif 1600w, img/hero-tsp-2000.avif 2000w"
       imagesizes="100vw" fetchpriority="high" media="(min-width:760px)">
-<link rel="preload" as="image" href="img/hero-m-750.webp"
-      imagesrcset="img/hero-m-750.webp 750w, img/hero-m-1000.webp 1000w, img/hero-m-1229.webp 1229w"
+<link rel="preload" as="image" type="image/avif" href="img/hero-tsp-m-750.avif"
+      imagesrcset="img/hero-tsp-m-750.avif 750w, img/hero-tsp-m-900.avif 900w"
       imagesizes="100vw" fetchpriority="high" media="(max-width:759px)">
-<link rel="stylesheet" href="css/main.css?v=20261117">
+<link rel="stylesheet" href="css/main.css?v=20261123">
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness",
 "name":"MB „TSP Statyba“","alternateName":"Tavo statybų partneris",
 "url":"https://tspstatyba.lt/","image":"https://tspstatyba.lt/img/og.jpg",
+"description":"Vidaus apdaila, šiltinimas, klinkerio klijavimas, NT pardavimas ir vystymas Šiauliuose.",
+"knowsAbout":["Vidaus apdaila","Šiltinimas","Klinkerio klijavimas","NT pardavimas ir vystymas"],
 "telephone":"+37063994290","email":"tavostatybupartneris@gmail.com",
 "address":{"@type":"PostalAddress","streetAddress":"Šatrijos g. 20-1","addressLocality":"Šiauliai","postalCode":"LT-76230","addressCountry":"LT"},
 "areaServed":"Šiauliai","foundingDate":"2024-06","vatID":"LT100017734711","taxID":"306822009",
@@ -88,19 +90,26 @@
   <section class="hero" id="hero">
     <div class="hero__media">
       <picture>
-        <source media="(max-width:759px)"
-                srcset="img/hero-m-750.webp 750w, img/hero-m-1000.webp 1000w, img/hero-m-1229.webp 1229w"
+        <source media="(max-width:759px)" type="image/avif"
+                srcset="img/hero-tsp-m-750.avif 750w, img/hero-tsp-m-900.avif 900w"
                 sizes="100vw">
-        <img src="img/hero-2048.webp"
-             srcset="img/hero-1600.webp 1600w, img/hero-2048.webp 2048w"
-             sizes="100vw" width="2048" height="1152" fetchpriority="high" decoding="async"
-             alt="Vienaukštis namas su baltu tinku, tamsaus klinkerio kolonomis ir dengta terasa">
+        <source media="(max-width:759px)" type="image/webp"
+                srcset="img/hero-tsp-m-750.webp 750w, img/hero-tsp-m-900.webp 900w"
+                sizes="100vw">
+        <source type="image/avif"
+                srcset="img/hero-tsp-1600.avif 1600w, img/hero-tsp-2000.avif 2000w"
+                sizes="100vw">
+        <img src="img/hero-tsp-2000.webp"
+             srcset="img/hero-tsp-1600.webp 1600w, img/hero-tsp-2000.webp 2000w"
+             sizes="100vw" width="2000" height="1500" fetchpriority="high" decoding="async"
+             style="object-position:50% 32%"
+             alt="Dviaukštis tamsaus klinkerio namas vakare su apšviesta dengta terasa, medžio apdaila ir balkonu">
       </picture>
     </div>
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__in">
       <h1><span class="w" style="--i:0">Statybos</span> <span class="w" style="--i:1">ir</span> <span class="w" style="--i:2">apdailos</span> <span class="w" style="--i:3">darbai</span> <span class="w" style="--i:4">Šiauliuose</span></h1>
-      <p class="hero__sub">Vidaus ir lauko apdaila, klinkeris, šiltinimas ir renovacija Šiauliuose ir regione.</p>
+      <p class="hero__sub"><span>Vidaus apdaila, šiltinimas, klinkerio klijavimas</span><br><span>NT pardavimas ir vystymas</span></p>
       <div class="hero__cta">
         <a class="btn" href="#kontaktai">Gauti pasiūlymą</a>
       </div>
@@ -111,13 +120,15 @@
   <section class="sect" id="apie">
     <div class="wrap intro__grid">
       <div class="intro__media" data-reveal>
-        <img src="img/intro-1000.webp" srcset="img/intro-700.webp 700w, img/intro-1000.webp 1000w, img/intro-1400.webp 1400w" sizes="(min-width:900px) 34vw, 74vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Dviaukštis namas: tinkuotas fasadas, tamsaus klinkerio cokolis ir medinė garažo durų apdaila">
+        <picture><source type="image/avif" srcset="img/intro-tsp-700.avif 700w, img/intro-tsp-1000.avif 1000w, img/intro-tsp-1400.avif 1400w" sizes="(min-width:1360px) 470px, (min-width:900px) 34vw, 74vw"><img src="img/intro-tsp-1000.webp" srcset="img/intro-tsp-700.webp 700w, img/intro-tsp-1000.webp 1000w, img/intro-tsp-1400.webp 1400w" sizes="(min-width:1360px) 470px, (min-width:900px) 34vw, 74vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Dviaukštis pastatas su tamsaus klinkerio viršumi, šviesaus klinkerio apačia ir metaliniais laiptais ant fasado"></picture>
       </div>
       <div class="intro__text">
+        <p class="intro__kicker" data-reveal>TSP STATYBA</p>
         <h2 class="intro__claim" data-reveal>Statome kokybę, kuria galima pasitikėti</h2>
         <div class="rule" data-reveal data-delay="60"></div>
-        <p class="lede" data-reveal data-delay="90">MB „TSP Statyba“ yra Šiaulių statybos ir apdailos komanda, kuriai vadovauja Lukas Stancelis. Imamės darbų nuo atskirų patalpų apdailos iki fasado ar pilnos renovacijos: fasadų šiltinimas, dekoratyvinis tinkavimas, klinkerio klijavimas ir vidaus apdailos darbai iš vienų rankų.</p>
-        <p class="lede" data-reveal data-delay="130">Kiekvieną objektą perduodame užbaigtą iki galo.</p>
+        <p class="lede intro__lead" data-reveal data-delay="90">Patikimi sprendimai. Atsakingas požiūris. Kokybiška statyba.</p>
+        <p class="lede" data-reveal data-delay="110">TSP Statyba – statybų įmonė, kurioje kiekvienas projektas grindžiamas atsakomybe, profesionalumu ir dėmesiu kokybei. Įmonės vadovas Lukas Stancelis siekia, kad kiekvienas įgyvendintas darbas atitiktų aukščiausius standartus, o klientų pasitikėjimas būtų ilgalaikis.</p>
+        <p class="lede" data-reveal data-delay="130">Kuriame ne tik pastatus – kuriame tvirtą pagrindą ateičiai.</p>
         <p class="intro__meta" data-reveal data-delay="170">Šiauliai · vadovas Lukas Stancelis · veikia nuo 2024 m.</p>
       </div>
     </div>
@@ -135,76 +146,94 @@
 
     <div class="wrap objs">
 
-      <!-- W1 -->
+      <!-- W1 · Šiltinimas ir dekoratyvinis tinkavimas: didelis kadras + du dešinėje -->
       <article class="case">
         <header class="case__head" data-reveal>
-          <h3 class="case__title">Klinkerio fasadas ir terasa</h3>
+          <h3 class="case__title">Šiltinimas ir dekoratyvinis tinkavimas</h3>
         </header>
-        <div class="case__stage">
-          <div data-reveal class="ph case__main">
-            <img class="ar32" src="img/w1-a-1800.webp" srcset="img/w1-a-900.webp 900w, img/w1-a-1600.webp 1600w, img/w1-a-1800.webp 1800w" sizes="(min-width:900px) 66vw, 78vw" width="1800" height="1200" loading="lazy" decoding="async" alt="Dviaukštis tamsaus klinkerio namas vakare su apšviesta terasa ir įėjimo zona">
-          </div>
-          <div data-reveal data-delay="90" class="ph case__inset">
-            <img class="ar45" src="img/w1-b-1000.webp" srcset="img/w1-b-700.webp 700w, img/w1-b-1000.webp 1000w" sizes="(min-width:900px) 24vw, 78vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Šviesaus mūro fasadas su tamsia plytelių apdaila ir trinkelėmis klotu kiemu">
-          </div>
+        <div class="case__stage case__stage--trio">
+          <div data-reveal class="ph case__m"><picture><source media="(max-width:899px)" type="image/avif" srcset="img/s1-mm-700.avif 700w, img/s1-mm-1000.avif 1000w, img/s1-mm-1200.avif 1200w" sizes="83vw"><source media="(max-width:899px)" type="image/webp" srcset="img/s1-mm-700.webp 700w, img/s1-mm-1000.webp 1000w, img/s1-mm-1200.webp 1200w" sizes="83vw"><source type="image/avif" srcset="img/s1-m-900.avif 900w, img/s1-m-1400.avif 1400w, img/s1-m-1840.avif 1840w" sizes="(min-width:1360px) 815px, (min-width:900px) 60vw, 83vw"><img class="ar32" src="img/s1-m-1840.webp" srcset="img/s1-m-900.webp 900w, img/s1-m-1400.webp 1400w, img/s1-m-1840.webp 1840w" sizes="(min-width:1360px) 815px, (min-width:900px) 60vw, 83vw" width="1840" height="1227" loading="lazy" decoding="async" alt="Baltai tinkuotas dviaukštis namas su tamsiais stogo kraštais ir juodais garažo vartais"></picture></div>
+          <div data-reveal data-delay="70" class="ph case__s case__s1"><picture><source media="(max-width:899px)" type="image/avif" srcset="img/s1-am-700.avif 700w, img/s1-am-1000.avif 1000w, img/s1-am-1200.avif 1200w" sizes="83vw"><source media="(max-width:899px)" type="image/webp" srcset="img/s1-am-700.webp 700w, img/s1-am-1000.webp 1000w, img/s1-am-1200.webp 1200w" sizes="83vw"><source type="image/avif" srcset="img/s1-a-600.avif 600w, img/s1-a-900.avif 900w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw"><img src="img/s1-a-900.webp" srcset="img/s1-a-600.webp 600w, img/s1-a-900.webp 900w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw" width="900" height="600" loading="lazy" decoding="async" alt="Žaliai tinkuotas vienaukštis namas su baltais langų apvadais ir dengta terasa su sofa"></picture></div>
+          <div data-reveal data-delay="140" class="ph case__s case__s2"><picture><source media="(max-width:899px)" type="image/avif" srcset="img/s1-bm-700.avif 700w, img/s1-bm-1000.avif 1000w, img/s1-bm-1200.avif 1200w" sizes="83vw"><source media="(max-width:899px)" type="image/webp" srcset="img/s1-bm-700.webp 700w, img/s1-bm-1000.webp 1000w, img/s1-bm-1200.webp 1200w" sizes="83vw"><source type="image/avif" srcset="img/s1-b-600.avif 600w, img/s1-b-900.avif 900w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw"><img src="img/s1-b-900.webp" srcset="img/s1-b-600.webp 600w, img/s1-b-900.webp 900w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw" width="900" height="600" loading="lazy" decoding="async" alt="Baltai tinkuotas dviaukštis namas su kaltiniu balkonu ir tamsiais lietvamzdžiais"></picture></div>
         </div>
       </article>
 
-      <!-- W2 -->
+      <!-- W2 · Vidaus apdaila iki rakto (du buvę vidaus blokai sujungti) -->
       <article class="case case--r">
         <header class="case__head" data-reveal>
           <h3 class="case__title">Vidaus apdaila iki rakto</h3>
         </header>
         <div class="case__stage case__stage--tri case__stage--trir">
           <div data-reveal class="ph case__t1">
-            <img class="ar45" src="img/w2-a-900.webp" srcset="img/w2-a-700.webp 700w, img/w2-a-900.webp 900w" sizes="(min-width:900px) 40vw, 78vw" width="900" height="1125" loading="lazy" decoding="async" alt="Svetainė su medinių lentelių siena ir koridorius po vidaus apdailos darbų">
+            <img class="ar45" src="img/w2-a-900.webp" srcset="img/w2-a-700.webp 700w, img/w2-a-900.webp 900w" sizes="(min-width:1360px) 505px, (min-width:900px) 37vw, 83vw" width="900" height="1125" loading="lazy" decoding="async" alt="Svetainė su medinių lentelių siena ir koridorius po vidaus apdailos darbų">
           </div>
           <div data-reveal data-delay="70" class="ph case__t2">
-            <img class="ar45" src="img/w2-b-900.webp" srcset="img/w2-b-700.webp 700w, img/w2-b-900.webp 900w" sizes="(min-width:900px) 30vw, 78vw" width="900" height="1125" loading="lazy" decoding="async" alt="Vonios kambarys su marmuro imitacijos plytelėmis ir laisvai stovinčia vonia">
+            <img class="ar45" src="img/w2-b-900.webp" srcset="img/w2-b-700.webp 700w, img/w2-b-900.webp 900w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw" width="900" height="1125" loading="lazy" decoding="async" alt="Vonios kambarys su marmuro imitacijos plytelėmis ir laisvai stovinčia vonia">
           </div>
           <div data-reveal data-delay="140" class="ph case__t3">
-            <img class="ar45" src="img/w2-c-900.webp" srcset="img/w2-c-700.webp 700w, img/w2-c-900.webp 900w" sizes="(min-width:900px) 24vw, 78vw" width="900" height="1125" loading="lazy" decoding="async" alt="Vonios kambarys su stiklo dušo kabina, marmuro grindimis ir linijiniais lubų šviestuvais">
+            <img class="ar45" src="img/w2-c-900.webp" srcset="img/w2-c-700.webp 700w, img/w2-c-900.webp 900w" sizes="(min-width:1360px) 295px, (min-width:900px) 22vw, 83vw" width="900" height="1125" loading="lazy" decoding="async" alt="Vonios kambarys su stiklo dušo kabina, marmuro grindimis ir linijiniais lubų šviestuvais">
           </div>
+        </div>
+        <div class="case__more" data-strip data-reveal>
+          <div class="case__strip">
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s1-h480.avif 640w, img/c2-s1-h720.avif 960w" sizes="(min-width:900px) 320px, 267px"><img data-src="img/c2-s1-h720.webp" data-srcset="img/c2-s1-h480.webp 640w, img/c2-s1-h720.webp 960w" sizes="(min-width:900px) 320px, 267px" width="960" height="720" loading="lazy" decoding="async" alt="Erdvi svetainė su eglute klotu parketu, raudonų plytų siena ir dideliais stumdomais langais"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s2-h480.avif 640w, img/c2-s2-h720.avif 960w" sizes="(min-width:900px) 320px, 267px"><img data-src="img/c2-s2-h720.webp" data-srcset="img/c2-s2-h480.webp 640w, img/c2-s2-h720.webp 960w" sizes="(min-width:900px) 320px, 267px" width="960" height="720" loading="lazy" decoding="async" alt="Šviesi patalpa su eglute klotu parketu, baltomis durimis ir dekoratyviniais lubų profiliais"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s3-h480.avif 360w, img/c2-s3-h720.avif 540w" sizes="(min-width:900px) 180px, 150px"><img data-src="img/c2-s3-h720.webp" data-srcset="img/c2-s3-h480.webp 360w, img/c2-s3-h720.webp 540w" sizes="(min-width:900px) 180px, 150px" width="540" height="720" loading="lazy" decoding="async" alt="Vonios kambarys su didelio formato plytelėmis, marmuro rašto grindimis, LED juostomis lubose ir dušo sienele"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s4-h480.avif 360w, img/c2-s4-h720.avif 540w" sizes="(min-width:900px) 180px, 150px"><img data-src="img/c2-s4-h720.webp" data-srcset="img/c2-s4-h480.webp 360w, img/c2-s4-h720.webp 540w" sizes="(min-width:900px) 180px, 150px" width="540" height="720" loading="lazy" decoding="async" alt="Šviesi patalpa prie langų su juodai baltomis raštuotomis grindų plytelėmis"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s5-h480.avif 720w, img/c2-s5-h720.avif 1080w" sizes="(min-width:900px) 360px, 300px"><img data-src="img/c2-s5-h720.webp" data-srcset="img/c2-s5-h480.webp 720w, img/c2-s5-h720.webp 1080w" sizes="(min-width:900px) 360px, 300px" width="1080" height="720" loading="lazy" decoding="async" alt="Svetainė su medinių lentelių siena, sofa ir dideliu langu po apdailos darbų"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s6-h480.avif 640w, img/c2-s6-h720.avif 960w" sizes="(min-width:900px) 320px, 267px"><img data-src="img/c2-s6-h720.webp" data-srcset="img/c2-s6-h480.webp 640w, img/c2-s6-h720.webp 960w" sizes="(min-width:900px) 320px, 267px" width="960" height="720" loading="lazy" decoding="async" alt="Patalpa su pakopinėmis gipso kartono lubomis ir dviem dideliais langais į kiemą"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s7-h480.avif 360w, img/c2-s7-h720.avif 540w" sizes="(min-width:900px) 180px, 150px"><img data-src="img/c2-s7-h720.webp" data-srcset="img/c2-s7-h480.webp 360w, img/c2-s7-h720.webp 540w" sizes="(min-width:900px) 180px, 150px" width="540" height="720" loading="lazy" decoding="async" alt="Laiptinė su dekoratyviniu tinku ant sienos ir mediniais laiptais"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c2-s8-h480.avif 384w, img/c2-s8-h720.avif 576w" sizes="(min-width:900px) 192px, 160px"><img data-src="img/c2-s8-h720.webp" data-srcset="img/c2-s8-h480.webp 384w, img/c2-s8-h720.webp 576w" sizes="(min-width:900px) 192px, 160px" width="576" height="720" loading="lazy" decoding="async" alt="Erdvi patalpa su mediniais laiptais ir naujomis grindimis"></picture></div>
+          </div>
+          <button class="strip__btn strip__btn--l" type="button" aria-label="Ankstesnės nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+          <button class="strip__btn strip__btn--r" type="button" aria-label="Kitos nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
         </div>
       </article>
 
-      <!-- W3 -->
+      <!-- W3 · Klinkerio fasadai -->
       <article class="case">
         <header class="case__head" data-reveal>
-          <h3 class="case__title">Vidaus įrengimo darbai</h3>
+          <h3 class="case__title">Klinkerio fasadai – ilgaamžė estetika ir patikima kokybė</h3>
         </header>
+        <p class="case__text" data-reveal>Klinkerio fasadas – tai solidumo, išskirtinio dizaino ir ilgaamžiškumo derinys. Kruopščiai atliekami darbai, kokybiškos medžiagos ir dėmesys kiekvienai detalei leidžia sukurti estetišką bei aplinkos poveikiui atsparų fasadą, kuris išlaiko savo grožį ir vertę ilgus metus.</p>
         <div class="case__stage">
-          <div data-reveal class="ph case__main">
-            <img class="ar32" src="img/w3-a-1600.webp" srcset="img/w3-a-900.webp 900w, img/w3-a-1600.webp 1600w" sizes="(min-width:900px) 66vw, 78vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Svetainė su medinių lentelių siena, sofa ir dideliu langu po apdailos darbų">
+          <div data-reveal class="ph case__main"><picture><source media="(max-width:899px)" type="image/avif" srcset="img/c3-am-700.avif 700w, img/c3-am-1000.avif 1000w, img/c3-am-1200.avif 1200w" sizes="83vw"><source media="(max-width:899px)" type="image/webp" srcset="img/c3-am-700.webp 700w, img/c3-am-1000.webp 1000w, img/c3-am-1200.webp 1200w" sizes="83vw"><source type="image/avif" srcset="img/c3-a-900.avif 900w, img/c3-a-1400.avif 1400w, img/c3-a-1840.avif 1840w" sizes="(min-width:1360px) 920px, (min-width:900px) 68vw, 83vw"><img class="ar32" src="img/c3-a-1840.webp" srcset="img/c3-a-900.webp 900w, img/c3-a-1400.webp 1400w, img/c3-a-1840.webp 1840w" sizes="(min-width:1360px) 920px, (min-width:900px) 68vw, 83vw" width="1840" height="1227" loading="lazy" decoding="async" alt="Vienaukštis namas su rusvo klinkerio fasadu, tamsiais langais ir plačia stogo pastoge"></picture></div>
+          <div data-reveal data-delay="90" class="ph case__inset"><picture><source type="image/avif" srcset="img/c3-b-700.avif 700w, img/c3-b-1000.avif 1000w, img/c3-b-1200.avif 1200w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw"><img class="ar45" src="img/c3-b-1200.webp" srcset="img/c3-b-700.webp 700w, img/c3-b-1000.webp 1000w, img/c3-b-1200.webp 1200w" sizes="(min-width:1360px) 400px, (min-width:900px) 30vw, 83vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Klinkerio fasado kampas su klinkerio kolona, medžio lentelių apdaila ir dengta terasa"></picture></div>
+        </div>
+        <div class="case__more" data-strip data-reveal>
+          <div class="case__strip">
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c3-s1-h480.avif 767w, img/c3-s1-h720.avif 1150w" sizes="(min-width:900px) 383px, 319px"><img data-src="img/c3-s1-h720.webp" data-srcset="img/c3-s1-h480.webp 767w, img/c3-s1-h720.webp 1150w" sizes="(min-width:900px) 383px, 319px" width="1150" height="720" loading="lazy" decoding="async" alt="Tamsaus klinkerio pastatas plokščiu stogu su medžio lentelių intarpais ir dideliais langais"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c3-s2-h480.avif 640w, img/c3-s2-h720.avif 960w" sizes="(min-width:900px) 320px, 267px"><img data-src="img/c3-s2-h720.webp" data-srcset="img/c3-s2-h480.webp 640w, img/c3-s2-h720.webp 960w" sizes="(min-width:900px) 320px, 267px" width="960" height="720" loading="lazy" decoding="async" alt="Įėjimas į namą: rusvo klinkerio sienos, tamsios lauko durys ir trinkelėmis išklotas kiemas"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c3-s3-h480.avif 614w, img/c3-s3-h720.avif 921w" sizes="(min-width:900px) 307px, 256px"><img data-src="img/c3-s3-h720.webp" data-srcset="img/c3-s3-h480.webp 614w, img/c3-s3-h720.webp 921w" sizes="(min-width:900px) 307px, 256px" width="921" height="720" loading="lazy" decoding="async" alt="Vienaukštis namas su pilku klinkeriu ir baltu tinku, raudonu stogu ir trinkelių kiemu"></picture></div>
           </div>
-          <div data-reveal data-delay="90" class="ph case__inset">
-            <img class="ar45" src="img/w3-b-1000.webp" srcset="img/w3-b-700.webp 700w, img/w3-b-1000.webp 1000w" sizes="(min-width:900px) 24vw, 78vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Erdvi patalpa su mediniais laiptais ir naujomis grindimis">
-          </div>
+          <button class="strip__btn strip__btn--l" type="button" aria-label="Ankstesnės nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+          <button class="strip__btn strip__btn--r" type="button" aria-label="Kitos nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
         </div>
       </article>
-    </div>
 
-    <!-- W4 · full-bleed -->
-    <article class="obj obj--bleed" style="margin-block:clamp(44px,5.5vw,84px)">
-      <div class="obj__media" data-reveal>
-        <picture>
-          <source media="(max-width:899px)" srcset="img/w4-m-750.webp 750w, img/w4-m-1100.webp 1100w" sizes="100vw">
-          <img src="img/w4-2048.webp" srcset="img/w4-1600.webp 1600w, img/w4-2048.webp 2048w" sizes="100vw" width="2048" height="853" loading="lazy" decoding="async" alt="Vienaukštis namas su klinkerio cokoliu, tinkuotu fasadu ir plačiais stogo išsikišimais">
-        </picture>
-        <p class="obj__cap--over">Fasado apdaila ir mūro darbai</p>
-      </div>
-    </article>
-
-    <div class="wrap objs">
-      <!-- W5 -->
-      <article class="case">
+      <!-- W4 · NT statyba ir vystymas -->
+      <article class="case case--r">
         <header class="case__head" data-reveal>
-          <h3 class="case__title">Mūro ir tinko fasadas</h3>
+          <h3 class="case__title">NT statyba ir vystymas – kuriame vertę ateičiai</h3>
         </header>
-        <div class="case__stage case__stage--solo">
-          <div data-reveal class="ph case__main">
-            <img class="ar32" src="img/w5-2048.webp" srcset="img/w5-900.webp 900w, img/w5-1400.webp 1400w, img/w5-2048.webp 2048w" sizes="(min-width:900px) 92vw, 78vw" width="2048" height="1365" loading="lazy" decoding="async" alt="Vienaukštis namas su mūro ir tinko fasadu, trinkelių taku ir sutvarkyta veja">
+        <p class="case__text" data-reveal>Užsiimame nekilnojamojo turto statyba ir vystymu, siekdami kurti kokybiškus, funkcionalius ir šiuolaikiškus sprendimus. Kiekvieną projektą įgyvendiname atsakingai – nuo pirminės idėjos ir planavimo iki galutinio rezultato. Mums svarbu ne tik statyti, bet ir kurti ilgalaikę vertę, patikimą aplinką bei erdves, kuriose gera gyventi.</p>
+        <div class="case__stage">
+          <div data-reveal class="ph case__main"><picture><source media="(max-width:899px)" type="image/avif" srcset="img/c4-am-700.avif 700w, img/c4-am-1000.avif 1000w, img/c4-am-1200.avif 1200w" sizes="83vw"><source media="(max-width:899px)" type="image/webp" srcset="img/c4-am-700.webp 700w, img/c4-am-1000.webp 1000w, img/c4-am-1200.webp 1200w" sizes="83vw"><source type="image/avif" srcset="img/c4-a-900.avif 900w, img/c4-a-1400.avif 1400w, img/c4-a-1840.avif 1840w" sizes="(min-width:1360px) 920px, (min-width:900px) 68vw, 83vw"><img class="ar32" src="img/c4-a-1840.webp" srcset="img/c4-a-900.webp 900w, img/c4-a-1400.webp 1400w, img/c4-a-1840.webp 1840w" sizes="(min-width:1360px) 920px, (min-width:900px) 68vw, 83vw" width="1840" height="1227" loading="lazy" decoding="async" alt="Du darbininkai kloja grindinio šildymo vamzdžius naujo namo pirmame aukšte"></picture></div>
+          <div data-reveal data-delay="90" class="ph case__inset case__vid is-paused" data-video>
+            <picture><source type="image/avif" srcset="img/c4-video-poster.avif"><img class="ar45 case__poster" src="img/c4-video-poster.webp" width="1080" height="1920" loading="lazy" decoding="async" alt=""></picture>
+            <video class="ar45" muted loop playsinline preload="none" width="720" height="1280" data-poster="img/c4-video-poster.webp" aria-label="Vaizdo įrašas: grindinio šildymo vamzdžiai, išdėstyti naujo namo pirmame aukšte"><source src="video/nt-grindinis.mp4" type="video/mp4"><source src="video/nt-grindinis.webm" type="video/webm"></video>
+            <button class="case__play" type="button" aria-label="Paleisti vaizdo įrašą"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
           </div>
+        </div>
+        <div class="case__more" data-strip data-reveal>
+          <div class="case__strip">
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c4-s1-h480.avif 414w, img/c4-s1-h720.avif 620w" sizes="(min-width:900px) 207px, 172px"><img data-src="img/c4-s1-h720.webp" data-srcset="img/c4-s1-h480.webp 414w, img/c4-s1-h720.webp 620w" sizes="(min-width:900px) 207px, 172px" width="620" height="720" loading="lazy" decoding="async" alt="Vieno aukšto namo pirmo aukšto planas su kambarių plotais ir matmenimis"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c4-s2-h480.avif 640w, img/c4-s2-h720.avif 960w" sizes="(min-width:900px) 320px, 267px"><img data-src="img/c4-s2-h720.webp" data-srcset="img/c4-s2-h480.webp 640w, img/c4-s2-h720.webp 960w" sizes="(min-width:900px) 320px, 267px" width="960" height="720" loading="lazy" decoding="async" alt="Naujo namo pamatai sklype su armatūros strypais ir žemės sankasomis"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c4-s3-h480.avif 360w, img/c4-s3-h720.avif 540w" sizes="(min-width:900px) 180px, 150px"><img data-src="img/c4-s3-h720.webp" data-srcset="img/c4-s3-h480.webp 360w, img/c4-s3-h720.webp 540w" sizes="(min-width:900px) 180px, 150px" width="540" height="720" loading="lazy" decoding="async" alt="Sanitarinio mazgo patalpa iš blokelių su paruoštais kanalizacijos vamzdžiais"></picture></div>
+            <div class="ph"><picture><source type="image/avif" data-srcset="img/c4-s4-h480.avif 360w, img/c4-s4-h720.avif 540w" sizes="(min-width:900px) 180px, 150px"><img data-src="img/c4-s4-h720.webp" data-srcset="img/c4-s4-h480.webp 360w, img/c4-s4-h720.webp 540w" sizes="(min-width:900px) 180px, 150px" width="540" height="720" loading="lazy" decoding="async" alt="Naujo namo patalpa su išlietomis betoninėmis grindimis ir atviromis stogo santvaromis"></picture></div>
+          </div>
+          <button class="strip__btn strip__btn--l" type="button" aria-label="Ankstesnės nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+          <button class="strip__btn strip__btn--r" type="button" aria-label="Kitos nuotraukos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
         </div>
       </article>
     </div>
@@ -232,9 +261,10 @@
   <section class="sect" id="paslaugos">
     <div class="wrap">
       <div class="sect__head">
-        <h2 data-reveal>Ką darome</h2>
+        <h2 data-reveal>Mūsų atliekami darbai</h2>
         <div class="rule" data-reveal data-delay="60"></div>
-        <p data-reveal data-delay="90">Keturios sritys, viena komanda: nuo atskiro etapo iki viso objekto.</p>
+        <p class="sect__lead" data-reveal data-delay="90">Mūsų atliekami darbai – nuo idėjos iki kokybiško rezultato</p>
+        <p data-reveal data-delay="110">TSP Statyba teikia įvairias statybos ir apdailos paslaugas, užtikrindama profesionalų darbų atlikimą, kruopštumą ir atsakingą požiūrį kiekviename projekto etape. Mūsų tikslas – įgyvendinti klientų lūkesčius, pasiūlyti patikimus sprendimus ir pasirūpinti, kad kiekvienas atliktas darbas džiugintų kokybe bei ilgaamžiškumu.</p>
       </div>
 
       <div class="svc__grid">
@@ -504,6 +534,6 @@
 </div>
 
 <script src="js/lenis.min.js?v=20260926b" defer></script>
-<script src="js/main.js?v=20260926b" defer></script>
+<script src="js/main.js?v=20261123" defer></script>
 </body>
 </html>

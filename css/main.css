@@ -178,6 +178,10 @@ h3{font-weight:600;letter-spacing:-.005em}
 .intro__media img{width:100%;aspect-ratio:4/5;object-fit:cover;
   transition:transform 900ms var(--ease)}
 @media (hover:hover) and (pointer:fine){.intro__media:hover img{transform:scale(1.03)}}
+.intro__kicker{color:var(--accent);font-size:13px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.intro__text .lede.intro__lead{color:var(--tx);font-weight:600}
+.sect__head p.sect__lead{color:var(--tx);font-weight:600;font-size:clamp(16px,1.3vw,18px)}
 .intro__claim{font-size:clamp(23px,2.6vw,34px);font-weight:700;
   text-transform:uppercase;letter-spacing:.03em;line-height:1.22}
 .intro__text .lede{margin-top:22px;max-width:60ch}
@@ -240,6 +244,54 @@ h3{font-weight:600;letter-spacing:-.005em}
 .case__stage--trir .case__t1{grid-column:8/13}
 .case__stage--trir .case__t2{grid-column:4/8}
 .case__stage--trir .case__t3{grid-column:1/4}
+
+/* Šiltinimo blokas: didelis kadras kairėje, du sukrauti dešinėje, bendras aukštis vienodas */
+.case__stage--trio{grid-template-rows:1fr 1fr;row-gap:clamp(12px,1.5vw,22px);align-items:stretch}
+.case__m{grid-column:1/9;grid-row:1/3}
+.case__s1{grid-column:9/13;grid-row:1}
+.case__s2{grid-column:9/13;grid-row:2}
+.case__s img{position:absolute;inset:0;width:100%;height:100%}
+.case:has(.case__stage--trio){padding-bottom:0}
+
+/* bloko tekstas (klinkerio ir NT blokai) */
+.case__text{font-size:clamp(16px,1.2vw,17.5px);line-height:1.72;color:var(--tx-2);
+  max-width:68ch;margin:-4px 0 clamp(18px,2.2vw,30px)}
+
+/* papildomų nuotraukų juosta po pagrindiniais kadrais: natūralios proporcijos, be apkarpymo */
+.case:has(.case__more){padding-bottom:0}
+.case__more{position:relative;margin-top:calc(clamp(24px,4.5vw,64px) + clamp(12px,1.5vw,22px))}
+.case__stage--tri + .case__more{margin-top:clamp(12px,1.5vw,22px)}
+.case__strip{display:flex;gap:clamp(12px,1.5vw,22px);overflow-x:auto;
+  scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none}
+.case__strip::-webkit-scrollbar{display:none}
+.case__strip .ph{flex:0 0 auto;height:240px;scroll-snap-align:start}
+.case__strip .ph img{width:auto;height:100%}
+.ph picture{display:contents}
+.strip__btn{position:absolute;top:50%;z-index:3;width:46px;height:46px;border-radius:50%;
+  border:0;background:rgba(255,255,255,.96);color:var(--tx);cursor:pointer;
+  box-shadow:0 2px 14px rgba(20,22,23,.28);display:none;align-items:center;justify-content:center;
+  transform:translateY(-50%);transition:color var(--t-ui) var(--ease)}
+.strip__btn:hover{color:var(--accent)}
+.strip__btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strip__btn--l{left:10px}
+.strip__btn--r{right:10px}
+@media (hover:hover) and (pointer:fine) and (min-width:900px){
+  .case__more.can-l .strip__btn--l,.case__more.can-r .strip__btn--r{display:flex}
+}
+
+/* NT bloko video: kraunamas tik priartėjus, poster'is lazy */
+.case__vid video,.case__vid .case__poster{display:block;width:100%;height:100%;object-fit:cover}
+.case__vid video{position:absolute;inset:0;opacity:0;transition:opacity 300ms var(--ease)}
+.case__vid.is-on video{opacity:1}
+.case__vid .case__poster{position:relative}
+.case__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;
+  width:60px;height:60px;border-radius:50%;border:0;background:rgba(255,255,255,.94);
+  box-shadow:0 2px 14px rgba(20,22,23,.35);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity var(--t-ui) var(--ease)}
+.case__play svg{fill:var(--accent);margin-left:3px}
+.case__vid.is-paused .case__play{opacity:1;pointer-events:auto}
+.case__vid video{cursor:pointer}
 
 .obj--bleed .obj__media{position:relative;overflow:hidden}
 .obj--bleed img{width:100%;height:clamp(400px,62vh,700px);object-fit:cover}
@@ -430,6 +482,11 @@ select.f__field{appearance:none;-webkit-appearance:none;cursor:pointer}
   .case__inset{transform:none;box-shadow:none}
   .case__t2,.case__t3{margin-top:0}
   .obj--bleed img{height:min(56vh,460px)}
+  .case__more,.case__stage--tri + .case__more{margin-top:10px}
+  .case__strip{gap:10px;margin-inline:calc(-1 * var(--mx));padding-inline:var(--mx);
+    scroll-padding-inline:var(--mx)}
+  .case__strip .ph{height:200px}
+  .case__text{margin-top:-6px}
   .obj__cap--over{bottom:20px}
 
   .proc__grid{grid-template-columns:1fr;gap:30px}
@@ -463,6 +520,8 @@ select.f__field{appearance:none;-webkit-appearance:none;cursor:pointer}
   .hero__scrim{background:linear-gradient(180deg,rgba(20,22,23,.25) 0%,rgba(20,22,23,0) 26%),
     linear-gradient(180deg,rgba(20,22,23,0) 30%,rgba(20,22,23,.5) 55%,rgba(20,22,23,.78) 100%)}
   .hero__in{padding-bottom:clamp(28px,4vh,44px)}
+  /* kliento dvi eilutės lieka dviem eilutėmis ir siauriausiuose telefonuose */
+  .hero__sub{font-size:clamp(13.5px,3.75vw,16px)}
   .svc__grid{grid-template-columns:1fr;gap:26px}
   .svc__tile img{aspect-ratio:3/2}
   .revs{grid-template-columns:1fr}
